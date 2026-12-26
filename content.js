@@ -20,7 +20,7 @@ const SITE = {
       note: "Servers, network, Microsoft 365, security, compliance and daily IT support."
     },
     {
-      title: "Technical Support Engineer", place: "Samrudhi Techno Solutions", period: "About 4 years",
+      title: "Customer Support Engineer", place: "Samrudhi Techno Solutions", period: "About 4 years",
       note: ""
     },
     {
