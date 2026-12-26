@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Ravish HP, System Administrator</title>
+<meta name="claude:search" content="Personal portfolio website for Ravish HP, a system administrator in Karnataka, India. Thousands of tiles in 3D space form his portrait; scrolling flies through ten projects, each opening in a panel. Below are a work index, skills, background and contact. Dark petrol, chromate yellow and aluminium.">
+<meta name="description" content="Ravish HP is a system administrator in Karnataka, India, with over 8 years across customer care, technical support, infrastructure and security.">
+<meta name="theme-color" content="#07161c">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%23d9cc4a'/%3E%3Ccircle cx='16' cy='16' r='9' fill='none' stroke='%2307161c' stroke-width='3'/%3E%3Ccircle cx='16' cy='16' r='3' fill='%2307161c'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Saira:wdth,wght@75..125,400..700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<a class="skip" href="#work">Skip to the work list</a>
+
+<header class="bar">
+  <a class="mark" href="#top">Ravish HP</a>
+  <nav aria-label="Main">
+    <a href="#work">Work</a>
+    <a href="#about">About</a>
+    <a href="#contact">Contact</a>
+  </nav>
+</header>
+
+<main>
+  <section id="top" class="flight">
+    <div class="stage">
+      <canvas id="space" aria-hidden="true"></canvas>
+      <div class="hero" id="hero">
+        <h1>Ravish HP</h1>
+        <p>System administrator at an aerospace company in Karnataka. I run the servers, network and security, build the internal tools we need, and still pick up the support calls.</p>
+        <button id="start" class="btn" type="button">Fly through the work</button>
+      </div>
+      <div class="caption" id="caption">
+        <h2 id="capName"></h2>
+        <p id="capLine"></p>
+        <button id="capOpen" class="btn" type="button">Open project</button>
+      </div>
+      <div class="dots" id="dots" role="group" aria-label="Jump to a project"></div>
+    </div>
+  </section>
+
+  <section id="work" class="work">
+    <div class="wrap">
+      <h2>All the work</h2>
+      <ul id="list"></ul>
+    </div>
+  </section>
+
+  <section id="about" class="about">
+    <div class="wrap split">
+      <div>
+        <h2>What I do</h2>
+        <dl id="skills"></dl>
+      </div>
+      <div>
+        <h2>Background</h2>
+        <ol id="career"></ol>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact" class="contact">
+    <div class="wrap">
+      <h2>Get in touch</h2>
+      <ul id="links"></ul>
+      <p class="foot">Ravish HP, Karnataka, India</p>
+    </div>
+  </section>
+</main>
+
+<dialog id="panel" aria-labelledby="pName">
+  <div class="phead">
+    <p id="pMeta"></p>
+    <button id="pClose" type="button">Close</button>
+  </div>
+  <canvas id="pArt" width="960" height="400" aria-hidden="true"></canvas>
+  <h2 id="pName"></h2>
+  <p id="pLine" class="lead"></p>
+  <h3>Why it matters</h3>
+  <p id="pWhy"></p>
+  <h3>My part</h3>
+  <ul id="pDid"></ul>
+  <h3>Tools and methods</h3>
+  <p id="pTools"></p>
+  <p id="pLink"></p>
+  <div class="pnav">
+    <button id="pPrev" type="button">Previous</button>
+    <button id="pNext" type="button">Next</button>
+  </div>
+</dialog>
+
+<script src="portrait.js"></script>
+<script src="content.js"></script>
+<script src="art.js"></script>
+<script src="space.js"></script>
+<script src="main.js"></script>
+</body>
+</html>
